@@ -1,6 +1,6 @@
 ## Classe Utilisateur
 
-### Méthode emprunter(exemplaire)
+### Méthode emprunter()
 #### Préconditions
 - L'exemplaire doit exister dans le système.
 - L'exemplaire ne doit pas être déjà emprunté par cet utilisateur.
@@ -26,14 +26,14 @@
 
 ## Classe Exemplaire
 
-### Méthode set_disponibilite(disponible)
+### Méthode set_disponibilite()  
 #### Préconditions
 - La valeur de disponibilité doit être booléenne.
 
 #### Postconditions
 - Modifie la disponibilité de l'exemplaire selon la valeur fournie.
 
-### Méthode obtenir_disponibilite()
+### Méthode obtenir_disponibilite()  
 #### Préconditions
 - Aucune précondition spécifique.
 
@@ -44,7 +44,7 @@
 
 ## Classe Emplacement
 
-### Méthode assigner_exemplaire(exemplaire)
+### Méthode assigner_exemplaire()  
 #### Préconditions
 - Aucune précondition spécifique.
 
@@ -53,7 +53,7 @@
 
 ---
 
-## Classe Livre (Héritant de Ressource)
+## Classe Livre  
 
 ### Méthode obtenir_ISBN()
 #### Préconditions
@@ -64,7 +64,7 @@
 
 ---
 
-## Classe Revue (Héritant de Ressource)
+## Classe Revue  
 
 ### Méthode obtenir_numero()
 #### Préconditions
