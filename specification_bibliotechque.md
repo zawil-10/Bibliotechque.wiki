@@ -1,58 +1,35 @@
-# Spécifications des Méthodes
+## Classe Utilisateur
+
+### Méthode emprunter(exemplaire)
+#### Préconditions
+- L'exemplaire doit exister dans le système.
+- L'exemplaire ne doit pas être déjà emprunté par cet utilisateur.
+
+#### Postconditions
+- Si l'emprunt est effectué avec succès, l'exemplaire est ajouté à la liste des emprunts de l'utilisateur.
+
+### Méthode retourner(exemplaire)
+#### Préconditions
+- L'exemplaire doit exister dans la liste des emprunts de l'utilisateur.
+
+#### Postconditions
+- Si l'exemplaire est retourné avec succès, il devient à nouveau disponible pour l'emprunt.
+
+### Méthode lister_emprunts()
+#### Postconditions
+- Affiche la liste des emprunts de l'utilisateur.
 
 ---
 
-## Classe `Utilisateur`
+## Classe Exemplaire
 
-### Méthode `emprunter(exemplaire)`
+### Méthode set_disponibilite(disponible)
+#### Préconditions
+- La valeur de disponibilité doit être booléenne.
 
-**Préconditions :**
-- `exemplaire` doit être une instance de la classe `Exemplaire`.
+#### Postconditions
+- Modifie la disponibilité de l'exemplaire selon la valeur fournie.
 
-**Postconditions :**
-- **Si** `exemplaire` est disponible :
-    - L'exemplaire est marqué comme emprunté par l'utilisateur.
-    - L'exemplaire est ajouté à la liste d'emprunts de l'utilisateur.
-    - La disponibilité de l'exemplaire est mise à False.
-    - Un message indique que l'utilisateur a emprunté l'exemplaire.
-- **Sinon** :
-    - Aucune action n'est effectuée.
-    - Un message indique que l'exemplaire n'est pas disponible.
-
-### Méthode `retourner(exemplaire)`
-
-**Préconditions :**
-- `exemplaire` doit être une instance de la classe `Exemplaire`.
-
-**Postconditions :**
-- **Si** `exemplaire` est dans la liste d'emprunts de l'utilisateur :
-    - L'exemplaire est marqué comme disponible.
-    - L'exemplaire est retiré de la liste d'emprunts de l'utilisateur.
-    - Un message indique que l'utilisateur a retourné l'exemplaire.
-- **Sinon** :
-    - Aucune action n'est effectuée.
-    - Un message indique que l'exemplaire n'est pas emprunté par cet utilisateur.
-
----
-
-## Classe `Exemplaire`
-
-### Méthode `set_disponibilite(disponible)`
-
-**Préconditions :**
-- `disponible` doit être de type booléen.
-
-**Postconditions :**
-- La disponibilité de l'exemplaire est mise à la valeur de `disponible`.
-
----
-
-## Classe `Emplacement`
-
-### Méthode `assigner_exemplaire(exemplaire)`
-
-**Préconditions :**
-- `exemplaire` doit être une instance de la classe `Exemplaire`.
-
-**Postconditions :**
-- L'emplacement est associé à l'exemplaire spécifié.
+### Méthode obtenir_disponibilite()
+#### Postconditions
+- Renvoie l'état de disponibilité de l'exemplaire.
