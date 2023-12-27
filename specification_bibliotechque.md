@@ -16,6 +16,9 @@
 - Si l'exemplaire est retourné avec succès, il devient à nouveau disponible pour l'emprunt.
 
 ### Méthode lister_emprunts()
+#### Préconditions
+- Aucune précondition spécifique.
+
 #### Postconditions
 - Affiche la liste des emprunts de l'utilisateur.
 
@@ -31,5 +34,41 @@
 - Modifie la disponibilité de l'exemplaire selon la valeur fournie.
 
 ### Méthode obtenir_disponibilite()
+#### Préconditions
+- Aucune précondition spécifique.
+
 #### Postconditions
 - Renvoie l'état de disponibilité de l'exemplaire.
+
+---
+
+## Classe Emplacement
+
+### Méthode assigner_exemplaire(exemplaire)
+#### Préconditions
+- Aucune précondition spécifique.
+
+#### Postconditions
+- Assigner un exemplaire à cet emplacement.
+
+---
+
+## Classe Livre (Héritant de Ressource)
+
+### Méthode obtenir_ISBN()
+#### Préconditions
+- Aucune précondition spécifique.
+
+#### Postconditions
+- Renvoie l'ISBN du livre.
+
+---
+
+## Classe Revue (Héritant de Ressource)
+
+### Méthode obtenir_numero()
+#### Préconditions
+- Aucune précondition spécifique.
+
+#### Postconditions
+- Renvoie le numéro de la revue.
